@@ -1,0 +1,17 @@
+auv_swarm/
+├── Makefile
+├── include/
+│   ├── common.h       ← shared structs, macros
+│   ├── drone.h        ← thread state, drone API
+│   ├── fifo.h         ← FIFO API
+│   ├── mapfile.h      ← file I/O API
+│   └── signals.h      ← signal handler API
+├── src/
+│   ├── main.c         ← Mother Ship controller
+│   ├── drone.c        ← 3 threads per drone
+│   ├── fifo.c         ← named pipe comms
+│   ├── mapfile.c      ← coordinate logging
+│   ├── signals.c      ← SIGINT + SIGUSR1
+│   └── utils.c        ← utilities
+└── logs/
+    └── mission.map    ← persistent binary map
